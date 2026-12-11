@@ -1,0 +1,34 @@
+{
+ "region": "제주 제주시 노형동",
+ "nameEn": "Cheju Halla University",
+ "added": "2026-12-11",
+ "rank": 224,
+ "total": 354,
+ "nearby": [
+  {
+   "code": "JEJU-TOURISM",
+   "campus": "제주관광대학교",
+   "km": 5.0
+  },
+  {
+   "code": "JEJU-SARA",
+   "campus": "제주대학교 사라캠퍼스",
+   "km": 8.3
+  },
+  {
+   "code": "JEJU",
+   "campus": "제주대학교 아라캠퍼스",
+   "km": 8.4
+  },
+  {
+   "code": "SEHAN",
+   "campus": "세한대학교 영암캠퍼스",
+   "km": 141.4
+  },
+  {
+   "code": "MMU",
+   "campus": "국립목포해양대학교",
+   "km": 146.9
+  }
+ ]
+}
